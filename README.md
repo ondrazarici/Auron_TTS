@@ -53,7 +53,7 @@ Model a jeho licenční podmínky jsou dostupné prostřednictvím stránky Ko-f
 <div align="center">
 
   <a href="https://ko-fi.com/s/923b715fb5">
-    <img src="https://img.shields.io/badge/ZOBRAZIT%20HLAS%20AD%C3%89L-Na%20Ko--fi-a64dff?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Hlas Auron na Ko-fi">
+    <img src="https://img.shields.io/badge/ZOBRAZIT%20HLAS%20AURON-Na%20Ko--fi-a64dff?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Hlas Auron na Ko-fi">
   </a>
 
   <p><sub>Model není uložen v tomto GitHub repozitáři. GitHub slouží pouze jako informační stránka projektu.</sub></p>
